@@ -1,0 +1,15 @@
+[00:00:01.530] Server  LOG      ✓ Ready in 1372ms
+[00:00:04.857] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:05.027] Server  LOG     [pRPC] Calling get-pods-with-stats on http://192.190.136.28:6000/rpc
+[00:00:05.032] Server  LOG     [pRPC] Calling get-pods-with-stats on http://192.190.136.28:6000/rpc
+[00:00:05.500] Server  LOG     [pRPC] Success! Got data for getPeers
+[00:00:05.507] Server  LOG     [pRPC] Success! Got data for getNetworkInfo
+[00:00:12.838] Server  LOG     [pRPC] Cache hit for getPeers
+[00:00:12.845] Server  LOG     [pRPC] Cache hit for getNetworkInfo
+[00:00:27.046] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[00:01:08.693] Server  LOG     [pRPC] Calling get-pods-with-stats on http://192.190.136.28:6000/rpc
+[00:01:08.700] Server  LOG     [pRPC] Calling get-pods-with-stats on http://192.190.136.28:6000/rpc
+[00:01:09.176] Server  LOG     [pRPC] Success! Got data for getPeers
+[00:01:09.184] Server  LOG     [pRPC] Success! Got data for getNetworkInfo
+[00:01:15.247] Server  LOG     [pRPC] Cache hit for getPeers
+[00:01:15.254] Server  LOG     [pRPC] Cache hit for getNetworkInfo

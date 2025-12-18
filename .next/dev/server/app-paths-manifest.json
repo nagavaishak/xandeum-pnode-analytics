@@ -1,0 +1,6 @@
+{
+  "/api/prpc/route": "app/api/prpc/route.js",
+  "/calculator/page": "app/calculator/page.js",
+  "/page": "app/page.js",
+  "/roi/page": "app/roi/page.js"
+}

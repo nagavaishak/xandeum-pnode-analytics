@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-jetbrains: 'JetBrains Mono', monospace;
+  --font-space: 'Space Grotesk', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: #0A0A0F;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12121A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A3A;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3A3A4A;
+}
+
+::selection {
+  background: rgba(0, 217, 255, 0.3);
+  color: #FFFFFF;
+}
+
+/* Card styles */
+.card {
+  background-color: #1A1A24;
+  border-radius: 0.75rem;
+  border: 1px solid #2A2A3A;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: #3A3A4A;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Button styles */
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #0A0A0F, 0 0 0 4px #00D9FF;
+}
+
+.btn-primary {
+  background-color: #00D9FF;
+  color: #0A0A0F;
+  font-weight: 600;
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.3);
+}
+
+.btn-primary:hover {
+  background-color: rgba(0, 217, 255, 0.9);
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.4);
+}
+
+.btn-secondary {
+  background-color: #22222E;
+  color: white;
+  border: 1px solid #2A2A3A;
+}
+
+.btn-secondary:hover {
+  background-color: #1A1A24;
+  border-color: #3A3A4A;
+}
+
+/* Input styles */
+.input {
+  width: 100%;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  background-color: #22222E;
+  border: 1px solid #2A2A3A;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.input::placeholder {
+  color: #6B6B7B;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #00D9FF;
+  box-shadow: 0 0 0 1px #00D9FF;
+}
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+/* Badge styles */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.625rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badge-success {
+  background-color: rgba(16, 185, 129, 0.2);
+  color: #10B981;
+}
+
+.badge-warning {
+  background-color: rgba(245, 158, 11, 0.2);
+  color: #F59E0B;
+}
+
+.badge-danger {
+  background-color: rgba(239, 68, 68, 0.2);
+  color: #EF4444;
+}
+
+/* Table styles */
+.table-row {
+  border-bottom: 1px solid #2A2A3A;
+  transition: background-color 0.15s ease;
+}
+
+.table-row:hover {
+  background-color: #22222E;
+}
+
+.table-header {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6B6B7B;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.75rem 1rem;
+}
+
+.table-cell {
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+/* Metric styles */
+.metric-value {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: white;
+  font-family: var(--font-space);
+}
+
+.metric-label {
+  font-size: 0.875rem;
+  color: #A0A0B0;
+  margin-top: 0.25rem;
+}
+
+/* Utility classes */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-data {
+  font-family: var(--font-jetbrains);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #00D9FF 0%, #9D4EDD 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-text {
+  text-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+.glass {
+  background: rgba(26, 26, 36, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Recharts customization */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: #2A2A3A;
+}
+
+.recharts-text {
+  fill: #A0A0B0;
+  font-size: 12px;
+}
+
+/* Skeleton animation */
+.skeleton {
+  background-color: #22222E;
+  border-radius: 0.375rem;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
