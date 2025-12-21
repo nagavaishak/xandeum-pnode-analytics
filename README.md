@@ -9,7 +9,9 @@
 
 ### Real-time analytics dashboard with live data from Xandeum gossip network
 
-**[Demo Video](#demo) • [Features](#-features) • [Quick Start](#-quick-start) • [pRPC Integration](#-prpc-integration)**
+**• [Features](#-features) • [Quick Start](#-quick-start) • [pRPC Integration](#-prpc-integration)**
+
+**Demo Video - https://youtu.be/zUc9UT3QvYo**
 
 </div>
 
